@@ -1,0 +1,1 @@
+{"uuid":"bf6ff6b4-afe4-4fae-bf92-12dd2c842942","name":"Default test","children":["0d2e8907-1c62-4ae3-ba62-aecfe7b9781a"],"befores":[{"name":"generateAllureReport","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1772122644285,"stop":1772122644703}],"afters":[],"start":1772122644269,"stop":1772122648832}
